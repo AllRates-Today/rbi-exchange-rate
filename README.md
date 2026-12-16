@@ -32,16 +32,16 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-15 by Reserve Bank of India — 6 rates. Updated 2026-12-16.</summary>
+<summary>Table as text: published 2026-12-16 by Reserve Bank of India — 6 rates. Updated 2026-12-16.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
-| AED | INR | reference | 25.1057 |
-| EUR | INR | reference | 98.9473 |
-| GBP | INR | reference | 118.3849 |
-| IDR | INR | reference | 0.00500326 |
-| JPY | INR | reference | 0.5695 |
-| USD | INR | reference | 92.213 |
+| AED | INR | reference | 25.0442 |
+| EUR | INR | reference | 98.7914 |
+| GBP | INR | reference | 117.8757 |
+| IDR | INR | reference | 0.00499472 |
+| JPY | INR | reference | 0.5678 |
+| USD | INR | reference | 91.9857 |
 
 </details>
 
